@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alperen Öncül: games and software</title>
+<meta name="description" content="Games and software by Alperen Öncül, an electrical and electronics engineer in Istanbul. Main project: an online Okey 101 game in Godot.">
+<meta property="og:title" content="Alperen Öncül: games and software">
+<meta property="og:description" content="Main project: an online Okey 101 game in Godot. Also prototypes and Windows software.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nclalperen.github.io/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/tile.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BarlowCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tabletop">Skip to projects</a>
+
+<div class="felt">
+  <header class="wrap top">
+    <nav aria-label="Page">
+      <a href="#tabletop">Games</a>
+      <a href="#software">Software</a>
+      <a href="#agents">How I work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="intro">
+      <img class="tile" src="assets/img/tile.svg" width="60" height="84" alt="">
+      <div>
+        <h1>Alperen Öncül</h1>
+        <p class="lead">I'm an electrical and electronics engineer in Istanbul, and I make games and software. My main project is an online Okey 101 game for Steam.</p>
+        <p class="links">
+          <a href="mailto:alperen.oncul@ieee.org">Email</a>
+          <a href="https://github.com/nclalperen">GitHub</a>
+          <a href="https://www.linkedin.com/in/alperen-oncul">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap" id="tabletop">
+    <h2>Tabletop: Okey 101</h2>
+    <figure>
+      <video src="assets/video/tabletop-okey101.mp4" poster="assets/img/tabletop-poster.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Okey 101: play at a table on a moving train, the character creator, and a table on a ship at night"></video>
+      <figcaption>About a minute from the current version, without sound. The online scene shows two windows on one PC.</figcaption>
+    </figure>
+    <div class="cols">
+      <div>
+        <p>Okey 101 is a Turkish tile game for four players. In my version you sit at a 3D table on a train or a ship and play online with friends or with bots.</p>
+        <ul>
+          <li>The host checks every move. A player who loses the connection can rejoin the game.</li>
+          <li>Bots with four difficulty levels fill empty seats.</li>
+          <li>You can throw tomatoes at the other players. At the end, the winner throws them off the train.</li>
+        </ul>
+        <p>I decide the rules, the look and what goes into the game. AI agents write most of the code, to plans I approve. <a href="#agents">How that works</a></p>
+      </div>
+      <dl>
+        <dt>State</dt><dd>In development for Windows. Played online with friends. No public build yet.</dd>
+        <dt>Made with</dt><dd>Godot 4.7, GDScript, Steam networking</dd>
+        <dt>Since</dt><dd>February 2026</dd>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<main class="wrap">
+
+<section id="games">
+  <h2>Prototypes</h2>
+  <p class="under">Three smaller games. None of them is released.</p>
+
+  <article class="project">
+    <div class="media">
+      <img src="assets/img/geode-open.webp" width="1200" height="720" alt="Geode Lab: a stone split into two halves, with brown bands around a hollow full of crystals" loading="lazy">
+    </div>
+    <div class="text">
+      <h3>Geode Lab</h3>
+      <p>You clean a rough stone, mark a line around it, work along the line with a chisel and split it open. Each stone is generated from a seed, so what is inside is fixed before the first strike.</p>
+      <p>The pieces go on a shop table with a price tag you write yourself.</p>
+      <p class="facts">Godot, 3D. Started November 2026. Working title.</p>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article>
+      <img src="assets/img/bof-studio.webp" width="1280" height="720" alt="Bug or Feature?: three people at their desks in a small game studio inside a laundrette, with posters of their finished games on the wall" loading="lazy">
+      <h3>Bug or Feature?</h3>
+      <p>You run a small game studio from 1985 to 1995. You combine ideas, guess which players will like the result, and decide which bugs stay in the game as features.</p>
+      <p class="facts">JavaScript, 2D, runs in the browser. The pictures are drawn in code with AI help. Working title.</p>
+    </article>
+    <article>
+      <img src="assets/img/brick-wall.webp" width="1280" height="720" alt="Project Brick: a brick wall drawn in green lines, with a job sheet marked approved" loading="lazy">
+      <h3>Project Brick</h3>
+      <p>A bricklaying game built on rigid-body physics. Mortar goes from wet to tacky to cured, and joints can crack.</p>
+      <p class="facts">Godot, 2D, Rapier physics. Started July 2026. Working title.</p>
+    </article>
+  </div>
+</section>
+
+<section id="software">
+  <h2>Software</h2>
+
+  <article class="project">
+    <figure class="media">
+      <picture>
+        <source media="(min-width: 46rem)" srcset="assets/img/bladecontrol-dashboard.webp" width="1400" height="648">
+        <img src="assets/img/bladecontrol-panel.webp" width="780" height="1055" alt="BladeControl: processor and graphics temperature, fan target, performance modes and cooling modes" loading="lazy">
+      </picture>
+      <figcaption>The interface with sample values, from a test version after 0.1.6.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>BladeControl</h3>
+      <p>A Windows app that controls the fans, performance modes and temperature of a Razer Blade 16 laptop. A background service talks to the hardware, and a small desktop panel sends it requests.</p>
+      <p>It has about 1,000 automated tests. I have checked it on one model, the Razer Blade 16 (RZ09-0483). It is an independent project, not made or supported by Razer.</p>
+      <p class="facts">C#, .NET, WPF. Released, version 0.1.6.</p>
+      <p class="links"><a href="https://github.com/nclalperen/BladeControl">Code</a> <a href="https://github.com/nclalperen/BladeControl/releases">Download</a></p>
+    </div>
+  </article>
+
+  <article class="project">
+    <figure class="media">
+      <video src="assets/video/emwave-waveguide.mp4" poster="assets/img/emwave-poster.webp" width="1200" height="614" autoplay muted loop playsinline controls preload="metadata" aria-label="emwave-c: a pulse starts at the left and crosses a block between two metal walls"></video>
+      <figcaption>A 10 GHz pulse starts at the left and crosses a block of dielectric material between two metal walls.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>emwave-c</h3>
+      <p>A simulator that draws electromagnetic waves while they move. You paint materials onto a grid, place sources and watch the waves reflect and interfere.</p>
+      <p>It solves Maxwell's equations in 2D with the finite-difference time-domain method, on several processor threads. On my 32-thread PC it computes about 2,000 steps per second on a 512 × 256 grid. Every change is built and tested on Windows, macOS and Linux.</p>
+      <p>The start and the core are mostly my own work. AI agents wrote later parts under my direction.</p>
+      <p class="facts">C and C++. Since October 2025.</p>
+      <p class="links"><a href="https://github.com/nclalperen/emwave-c">Code</a></p>
+    </div>
+  </article>
+
+  <article class="project">
+    <figure class="media">
+      <picture>
+        <source media="(min-width: 46rem)" srcset="assets/img/gametracker-deals.webp" width="1168" height="417">
+        <img src="assets/img/gametracker-deals-small.webp" width="757" height="276" alt="Game Tracker: games on sale, each with its price, discount, price per hour and review score" loading="lazy">
+      </picture>
+      <figcaption>The deals page with sample data.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>Game Tracker</h3>
+      <p>A desktop app for a PC game library. It imports your games from Steam, follows prices on your wishlist and helps you pick what to play next.</p>
+      <p class="facts">TypeScript, React, Rust. Since October 2025. In development, last release 0.1.1.</p>
+      <p class="links"><a href="https://github.com/nclalperen/game-tracker">Code</a></p>
+    </div>
+  </article>
+</section>
+
+<section id="agents">
+  <h2>How I work with AI agents</h2>
+  <div class="read">
+    <p>AI agents, mainly Claude Code, write a large part of the code in my projects. I decide what gets built and check what comes back. This is the routine on Tabletop:</p>
+    <ol>
+      <li>I make the decision. It goes into a numbered list in the project that every agent works from.</li>
+      <li>An agent writes a plan for the piece. No code is written before I approve it.</li>
+      <li>One agent builds one piece, in its own copy of the project.</li>
+      <li>A second agent, which didn't build it, checks the piece against what "done" was agreed to mean.</li>
+      <li>Automated tests run before the piece goes into the main version.</li>
+      <li>I play it. Anything the player sees, hears or handles is done only after that.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Skills and education</h2>
+  <dl class="wide">
+    <dt>Programming</dt><dd>C#, C, GDScript, Python, MATLAB</dd>
+    <dt>Tools</dt><dd>Godot, Git, GitHub Actions, Claude Code</dd>
+    <dt>Languages</dt><dd>Turkish (native), English (advanced), German (intermediate)</dd>
+    <dt>Education</dt><dd>B.Sc. in Electrical and Electronics Engineering, Turkish-German University, Istanbul, 2020 to 2026. My bachelor thesis measured how noise, distance and heat affect network connections over power lines.</dd>
+  </dl>
+</section>
+
+</main>
+
+<footer id="contact" class="felt">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="links">
+      <a href="mailto:alperen.oncul@ieee.org">alperen.oncul@ieee.org</a>
+      <a href="https://github.com/nclalperen">github.com/nclalperen</a>
+      <a href="https://www.linkedin.com/in/alperen-oncul">linkedin.com/in/alperen-oncul</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
