@@ -107,6 +107,7 @@ figcaption { color: var(--muted); font-size: .9375rem; margin-top: .5rem; }
 .facts { color: var(--muted); font-size: 1rem; }
 
 #agents .read + h2 { margin-top: 3rem; }
+#agents h3 { margin-top: 2rem; }
 
 footer { padding: 2.5rem 0 3rem; }
 

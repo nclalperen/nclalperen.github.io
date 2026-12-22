@@ -162,6 +162,11 @@
       <li>Automated tests run before the piece goes into the main version.</li>
       <li>I play it. Anything the player sees, hears or handles is done only after that.</li>
     </ol>
+    <h3>How I read the code</h3>
+    <p>I mostly work in languages I can read and follow. On emwave-c, in late 2025, I checked every line. My projects are too big for that now and the models have become much better, so I read parts of the code instead of all of it.</p>
+    <h3>Two mistakes I caught</h3>
+    <p>In BladeControl, an agent told me that changing the performance mode also sets the fans back to automatic, and it had built a new control on top of that. All 778 tests passed. I rejected it, because changing a power setting shouldn't take away your fan speed. The agent then found the same assumption in seven places in the code. Now the two settings are separate, and tests check it. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">See the fix</a></p>
+    <p>While playing Tabletop, I couldn't lay a new group of tiles after opening my hand in Okey 101, but the bots could. I suspected the drop areas, and that was the cause: the groups already on the table covered nearly the whole space. Bots don't drag tiles, so they never ran into it. It was fixed the same day, and a test now covers it.</p>
   </div>
 </section>
 
