@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alperen Öncül: oyunlar ve yazılım</title>
+<meta name="description" content="Alperen Öncül'ün oyunları ve yazılımları. İstanbul'da elektrik-elektronik mühendisi. Ana proje: Tabletop, Godot ile yapılan bir online party game.">
+<meta property="og:title" content="Alperen Öncül: oyunlar ve yazılım">
+<meta property="og:description" content="Ana proje: Tabletop, Godot ile yapılan bir online party game. Ayrıca prototipler ve Windows yazılımları.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nclalperen.github.io/tr/">
+<link rel="canonical" href="https://nclalperen.github.io/tr/">
+<link rel="alternate" hreflang="en" href="https://nclalperen.github.io/">
+<link rel="alternate" hreflang="de" href="https://nclalperen.github.io/de/">
+<link rel="alternate" hreflang="tr" href="https://nclalperen.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://nclalperen.github.io/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1f0b0d">
+<link rel="icon" href="../assets/img/tile.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/BarlowCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#tabletop">Projelere geç</a>
+
+<header class="hero">
+  <nav class="lang" aria-label="Dil">
+    <a href="../" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+    <a href="../de/" lang="de" hreflang="de" aria-label="DE, Deutsch">DE</a>
+    <a href="../tr/" lang="tr" hreflang="tr" aria-label="TR, Türkçe" aria-current="page">TR</a>
+  </nav>
+  <nav class="pages" aria-label="Sayfa">
+    <a href="#tabletop">Oyunlar</a>
+    <a href="#software">Yazılım</a>
+    <a href="#agents">Yöntemim</a>
+    <a href="#contact">İletişim</a>
+  </nav>
+  <div class="shot" data-loop="../assets/video/finale.mp4">
+    <img src="../assets/img/finale.webp" width="1600" height="834" fetchpriority="high" alt="Tabletop'tan bir sahne: çizgili gömlekli bir kaptan hareket hâlindeki trenden baş aşağı uçuyor, parti şapkalı kazanan kapıdan izliyor">
+  </div>
+  <div class="title">
+    <h1>Alperen Öncül</h1>
+    <div>
+      <p>İstanbul'da oyun ve yazılım yapıyorum. Ana projem Tabletop, Steam için bir online party game. Bu sahnede oyunu kazanan, diğerlerini trenden atıyor.</p>
+      <p class="actions">
+        <a class="button" href="#film">Videoyu izle, 1:05</a>
+        <a href="mailto:alperen.oncul@ieee.org">E-posta</a>
+        <a href="https://github.com/nclalperen">GitHub</a>
+        <a href="https://www.linkedin.com/in/alperen-oncul">LinkedIn</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="tabletop">
+  <div class="band intro">
+    <h2>Tabletop</h2>
+    <div>
+      <p class="large">Tabletop'ta arkadaşlar klasik masa oyunlarını online olarak alışılmadık yerlerde oynuyor, örneğin hareket hâlindeki bir trende ya da gece bir gemide. İçindeki ilk oyun, dört kişilik Okey 101.</p>
+      <p>Sıradaki oyun Batak, şu anda yapım aşamasında. Tabletop geçici bir ad.</p>
+      <p>Kurallara, görünüme ve oyuna neyin gireceğine ben karar veriyorum. Kodun çoğunu, onayladığım planlara göre AI agent'lar yazıyor. <a href="#agents">Bu nasıl işliyor</a></p>
+    </div>
+  </div>
+
+  <figure class="film" id="film">
+    <div>
+      <video src="../assets/video/tabletop-okey101.mp4" poster="../assets/img/tabletop-poster.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Tabletop: hareket hâlindeki bir trende Okey 101, character creator ve gece bir gemideki masa"></video>
+      <button type="button" aria-label="Videoyu oynat, bir dakika beş saniye" hidden><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></button>
+    </div>
+    <figcaption>Güncel sürümden yaklaşık bir dakikalık Okey 101, sessiz. Online sahnede aynı PC'deki iki pencere görünüyor.</figcaption>
+  </figure>
+
+  <div class="scenes">
+    <figure class="shot wide" data-loop="../assets/video/ship.mp4">
+      <img src="../assets/img/ship.webp" width="1600" height="834" loading="lazy" alt="Aynı masa gece bir geminin güvertesinde, arkada dolunay, deniz feneri ve küpeştede martılar">
+      <figcaption>Başka bir mekân: gece bir gemi</figcaption>
+    </figure>
+    <figure class="shot ghost" data-loop="../assets/video/ghost.mp4">
+      <img src="../assets/img/ghost.webp" width="1600" height="834" loading="lazy" alt="Tren vagonundaki masada üç oyuncu. Pencerenin arkasından soluk bir hayalet tren geçiyor">
+      <figcaption>Pencereden hayalet bir tren geçiyor</figcaption>
+    </figure>
+    <figure class="shot tomato" data-loop="../assets/video/tomato.mp4">
+      <img src="../assets/img/tomato.webp" width="1280" height="666" loading="lazy" alt="Masanın karşısındaki parti şapkalı oyuncuya atılmaya hazır bir domates, arkadan kondüktör geçiyor">
+      <figcaption>Diğer oyunculara domates atabiliyorsun</figcaption>
+    </figure>
+    <figure class="shot deal" data-loop="../assets/video/deal.mp4">
+      <img src="../assets/img/deal.webp" width="960" height="500" loading="lazy" alt="Dört çift el ve yeşil çuhanın üzerinde uçuşan taşlar">
+      <figcaption>Taşlar dağıtılıyor</figcaption>
+    </figure>
+    <figure class="shot creator" data-loop="../assets/video/creator.mp4">
+      <img src="../assets/img/creator.webp" width="960" height="500" loading="lazy" alt="Character creator: masada topuzlu bir karakter, yanında saç modelleri ve saç renkleri">
+      <figcaption>Character creator</figcaption>
+    </figure>
+  </div>
+
+  <div class="band facts">
+    <p>Her hamleyi host kontrol ediyor. Bağlantısı kopan oyuncu oyuna geri dönebiliyor.</p>
+    <p>Boş yerleri dört zorluk seviyesi olan bot'lar dolduruyor.</p>
+    <dl>
+      <div><dt>Durum</dt><dd>Windows için geliştiriliyor. Arkadaşlarla online oynandı. Henüz public build yok.</dd></div>
+      <div><dt>Kullanılanlar</dt><dd>Godot 4.7, GDScript, Steam networking</dd></div>
+      <div><dt>Başlangıç</dt><dd>Şubat 2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="games" aria-labelledby="games-h">
+  <div class="band lead-in">
+    <h2 id="games-h">Prototipler</h2>
+    <p>Daha küçük üç oyun. Hiçbiri yayımlanmadı.</p>
+  </div>
+
+  <article class="proto geode">
+    <img src="../assets/img/geode-open.webp" width="1200" height="720" alt="İkiye ayrılmış bir taş, kristal dolu boşluğun çevresinde kahverengi halkalar" loading="lazy">
+    <div>
+      <h3>Geode Lab</h3>
+      <p>Ham bir taşı temizliyor, çevresine bir çizgi çiziyor, keskiyle çizgi boyunca ilerleyip taşı ikiye ayırıyorsun. Her taş bir seed'den üretiliyor, yani içinden ne çıkacağı ilk vuruştan önce belli.</p>
+      <p>Parçalar dükkândaki masaya çıkıyor, fiyat etiketini kendin yazıyorsun.</p>
+      <p class="small">Godot, 3D. Kasım 2026'da başladı. Geçici ad.</p>
+    </div>
+  </article>
+
+  <article class="proto bof">
+    <img src="../assets/img/bof-studio.webp" width="1280" height="720" alt="Bir çamaşırhanenin içindeki küçük oyun stüdyosunda masalarında üç kişi, duvarda bitirdikleri oyunların posterleri" loading="lazy">
+    <div>
+      <h3>Bug or Feature?</h3>
+      <p>1985'ten 1995'e kadar küçük bir oyun stüdyosunu yönetiyorsun. Fikirleri birleştiriyor, sonucu hangi oyuncuların seveceğini tahmin ediyor, hangi bug'ların feature olarak oyunda kalacağına karar veriyorsun.</p>
+      <p class="small">JavaScript, 2D, tarayıcıda çalışıyor. Görseller AI yardımıyla kodla çizildi. Geçici ad.</p>
+    </div>
+  </article>
+
+  <article class="proto brick">
+    <img src="../assets/img/brick-wall.webp" width="1280" height="720" alt="Yeşil çizgilerle çizilmiş bir tuğla duvar, yanında onaylanmış bir iş kâğıdı" loading="lazy">
+    <div>
+      <h3>Project Brick</h3>
+      <p>Rigid-body physics üzerine kurulu bir duvar örme oyunu. Harç önce ıslak, sonra yapışkan oluyor, en sonunda sertleşiyor. Derzler çatlayabiliyor.</p>
+      <p class="small">Godot, 2D, Rapier physics. Temmuz 2026'da başladı. Geçici ad.</p>
+    </div>
+  </article>
+</section>
+
+<section id="software" aria-labelledby="software-h">
+  <div class="band">
+    <h2 id="software-h">Yazılım</h2>
+
+    <article class="soft blade">
+      <figure>
+        <div class="stack">
+          <img class="back" src="../assets/img/bladecontrol-dashboard.webp" width="1400" height="648" alt="BladeControl dashboard'u: işlemci ve ekran kartı sıcaklığı, güç ve hızlı işlemler" loading="lazy">
+          <img class="front" src="../assets/img/bladecontrol-panel.webp" width="780" height="1055" alt="BladeControl'ün küçük masaüstü paneli: fan hedefi, performance mode'lar ve cooling mode'lar" loading="lazy">
+        </div>
+        <figcaption>Örnek değerlerle arayüz, 0.1.6'dan sonraki bir test sürümünden.</figcaption>
+      </figure>
+      <div>
+        <h3>BladeControl</h3>
+        <p>Razer Blade 16 laptop'un fanlarını, performance mode'larını ve sıcaklığını kontrol eden bir Windows uygulaması. Donanımla bir background service konuşuyor, küçük bir masaüstü paneli de ona istek gönderiyor.</p>
+        <p>Yaklaşık 1.000 otomatik testi var. Tek bir modelde denedim: Razer Blade 16 (RZ09-0483). Bağımsız bir proje, Razer tarafından yapılmadı ve desteklenmiyor.</p>
+        <p class="small">C#, .NET, WPF. Yayımlandı, sürüm 0.1.6.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/BladeControl/releases" aria-label="BladeControl'ü indir">İndir</a> <a href="https://github.com/nclalperen/BladeControl" aria-label="Kod: BladeControl">Kod</a></p>
+      </div>
+    </article>
+
+    <article class="soft wave">
+      <figure>
+        <div class="shot" data-loop="../assets/video/emwave-waveguide.mp4">
+          <img src="../assets/img/emwave-poster.webp" width="1200" height="614" alt="Kırmızı, sarı ve mavi bir dalga iki metal duvar arasındaki bloktan geçiyor" loading="lazy">
+        </div>
+        <figcaption>10 GHz'lik bir pulse soldan başlıyor ve iki metal duvar arasındaki dielectric bloktan geçiyor.</figcaption>
+      </figure>
+      <div>
+        <h3>emwave-c</h3>
+        <p>Elektromanyetik dalgaları hareket ederken çizen bir simülatör. Grid'in üzerine malzeme çiziyor, kaynak yerleştiriyor, dalgaların nasıl yansıdığını ve girişim yaptığını izliyorsun.</p>
+        <p>Maxwell denklemlerini 2D'de finite-difference time-domain yöntemiyle, birden fazla thread'de çözüyor. 32 thread'li PC'mde 512 × 256'lık bir grid'de saniyede yaklaşık 2.000 adım hesaplıyor. Her değişiklik Windows, macOS ve Linux'ta derlenip test ediliyor.</p>
+        <p>Başlangıcı ve core kısmı büyük ölçüde benim işim. Sonraki kısımları benim yönlendirmemle AI agent'lar yazdı.</p>
+        <p class="small">C ve C++. Ekim 2025'ten beri.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/emwave-c" aria-label="Kod: emwave-c">Kod</a></p>
+      </div>
+    </article>
+
+    <article class="soft deals">
+      <figure>
+        <picture>
+          <source media="(min-width: 46rem)" srcset="../assets/img/gametracker-deals.webp" width="1168" height="417">
+          <img src="../assets/img/gametracker-deals-small.webp" width="757" height="276" alt="İndirimdeki oyunlar; her birinin fiyatı, indirimi, saat başına fiyatı ve inceleme puanı" loading="lazy">
+        </picture>
+        <figcaption>Örnek verilerle deals sayfası.</figcaption>
+      </figure>
+      <div>
+        <h3>Game Tracker</h3>
+        <p>PC oyun kütüphanesi için bir masaüstü uygulaması. Oyunlarını Steam'den import ediyor, wishlist'indeki fiyatları takip ediyor ve sırada ne oynayacağını seçmene yardım ediyor.</p>
+        <p class="small">TypeScript, React, Rust. Ekim 2025'ten beri. Geliştiriliyor, son release 0.1.1.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/game-tracker" aria-label="Kod: Game Tracker">Kod</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="agents" aria-labelledby="agents-h">
+  <div class="band">
+    <div class="intro">
+      <h2 id="agents-h">AI agent'larla nasıl çalışıyorum</h2>
+      <p class="large">Projelerimdeki kodun büyük bir kısmını AI agent'lar yazıyor, en çok da Claude Code. Neyin yapılacağına ben karar veriyorum, geleni de ben kontrol ediyorum. Tabletop'taki düzen şöyle:</p>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M100 118 300 52 500 104 700 40 900 96 1100 46" fill="none" stroke="#1d1411" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
+      <svg class="icon train" viewBox="0 0 80 40" aria-hidden="true"><path fill="#1d1411" d="M6 30 2 34h14v-4h46V8h4V4H46v4h2v8H28V6h2V3H18v3h2v10h-6c-5 0-8 3-8 8z"/><circle cx="20" cy="34" r="5" fill="#1d1411"/><circle cx="36" cy="34" r="5" fill="#1d1411"/><circle cx="54" cy="33" r="6" fill="#1d1411"/><path fill="#efe3cc" d="M52 11h7v7h-7z"/></svg>
+      <svg class="icon hills" viewBox="0 0 80 40" aria-hidden="true"><path fill="#1d1411" d="m2 38 18-24 9 11L46 4l32 34z"/><path fill="#efe3cc" d="m46 4 9 9-5 3-4-3-4 4-4-3z"/></svg>
+      <ol>
+        <li>Kararı ben veriyorum. Karar, projedeki numaralı listeye giriyor ve her agent bu listeye göre çalışıyor.</li>
+        <li>Bir agent yapılacak parça için plan yazıyor. Ben onaylamadan kod yazılmıyor.</li>
+        <li>Bir agent tek bir parçayı, projenin kendine ait bir kopyasında yapıyor.</li>
+        <li>O parçayı yapmayan ikinci bir agent, işi önceden kararlaştırılan "done" tanımına göre kontrol ediyor.</li>
+        <li>Parça ana sürüme girmeden önce otomatik testler çalışıyor.</li>
+        <li>Oynuyorum. Oyuncunun gördüğü, duyduğu ya da kullandığı her şey ancak bundan sonra bitmiş sayılıyor.</li>
+      </ol>
+    </div>
+    <div class="notes">
+      <div><h3>Kodu nasıl okuyorum</h3><p>Çoğunlukla okuyup takip edebildiğim dillerle çalışıyorum. emwave-c'de, 2025'in sonunda, her satırı kontrol ettim. Projelerim artık bunun için fazla büyük, modeller de çok daha iyi. Bu yüzden kodun tamamını değil, bazı kısımlarını okuyorum.</p></div>
+      <div><h3>Yakaladığım iki hata</h3><div><p>BladeControl'de bir agent bana performance mode'u değiştirmenin fanları da otomatiğe aldığını söyledi, bunun üzerine yeni bir kontrol de yapmıştı. 778 testin hepsi geçti. Bunu reddettim, çünkü güç ayarını değiştirmek seçtiğin fan hızını elinden almamalı. Agent sonra aynı varsayımı kodda yedi yerde buldu. Şimdi iki ayar birbirinden ayrı ve testler bunu kontrol ediyor. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">Fix'i gör</a></p><p>Tabletop'ta Okey 101 oynarken elimi açtıktan sonra yeni per indiremedim, ama bot'lar indirebiliyordu. Drop area'lardan şüphelendim, sebep de buydu: masadaki perler alanın neredeyse tamamını kaplıyordu. Bot'lar taş sürüklemediği için bu sorunla hiç karşılaşmadı. Aynı gün düzeltildi, artık bir test de bunu kontrol ediyor.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+  <div class="band">
+    <h2 id="about-h">Beceriler ve eğitim</h2>
+    <dl class="skills">
+      <div><dt>Programlama</dt><dd class="big">C#, C, GDScript, Python, MATLAB</dd></div>
+      <div><dt>Araçlar</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code</dd></div>
+      <div><dt>Diller</dt><dd>Türkçe (ana dil), İngilizce (ileri), Almanca (orta)</dd></div>
+      <div><dt>Eğitim</dt><dd>Türk-Alman Üniversitesi, Elektrik-Elektronik Mühendisliği lisans, İstanbul, 2020-2026. Bitirme tezimde gürültünün, mesafenin ve ısının elektrik hattı üzerinden kurulan ağ bağlantılarını nasıl etkilediğini ölçtüm.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="band">
+    <h2>İletişim</h2>
+    <p class="mail"><a href="mailto:alperen.oncul@ieee.org">alperen.oncul@ieee.org</a> <a href="mailto:ncl.alperen@gmail.com">ncl.alperen@gmail.com</a></p>
+    <p class="actions">
+      <a href="https://github.com/nclalperen">github.com/nclalperen</a>
+      <a href="https://www.linkedin.com/in/alperen-oncul">linkedin.com/in/alperen-oncul</a>
+    </p>
+    <p class="small">İstanbul</p>
+  </div>
+</footer>
+
+<button type="button" id="motion" data-pause="Hareketli görüntüleri durdur" data-play="Hareketli görüntüleri oynat" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/><path class="go" d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+<script src="../loops.js"></script>
+</body>
+</html>

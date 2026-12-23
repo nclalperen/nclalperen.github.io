@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alperen Öncül: Spiele und Software</title>
+<meta name="description" content="Spiele und Software von Alperen Öncül aus Istanbul, mit einem Bachelor in Elektrotechnik. Hauptprojekt: Tabletop, ein Online Party Game in Godot.">
+<meta property="og:title" content="Alperen Öncül: Spiele und Software">
+<meta property="og:description" content="Hauptprojekt: Tabletop, ein Online Party Game in Godot. Dazu Prototypen und Software für Windows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nclalperen.github.io/de/">
+<link rel="canonical" href="https://nclalperen.github.io/de/">
+<link rel="alternate" hreflang="en" href="https://nclalperen.github.io/">
+<link rel="alternate" hreflang="de" href="https://nclalperen.github.io/de/">
+<link rel="alternate" hreflang="tr" href="https://nclalperen.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://nclalperen.github.io/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1f0b0d">
+<link rel="icon" href="../assets/img/tile.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/BarlowCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#tabletop">Zu den Projekten</a>
+
+<header class="hero">
+  <nav class="lang" aria-label="Sprache">
+    <a href="../" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+    <a href="../de/" lang="de" hreflang="de" aria-label="DE, Deutsch" aria-current="page">DE</a>
+    <a href="../tr/" lang="tr" hreflang="tr" aria-label="TR, Türkçe">TR</a>
+  </nav>
+  <nav class="pages" aria-label="Seite">
+    <a href="#tabletop">Spiele</a>
+    <a href="#software">Software</a>
+    <a href="#agents">Arbeitsweise</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
+  <div class="shot" data-loop="../assets/video/finale.mp4">
+    <img src="../assets/img/finale.webp" width="1600" height="834" fetchpriority="high" alt="Eine Szene aus Tabletop: Ein Kapitän im gestreiften Hemd fliegt kopfüber aus einem fahrenden Zug, und der Gewinner mit Partyhut schaut von der Tür aus zu">
+  </div>
+  <div class="title">
+    <h1>Alperen Öncül</h1>
+    <div>
+      <p>Ich mache Spiele und Software in Istanbul. Mein Hauptprojekt ist Tabletop, ein Online Party Game für Steam. In dieser Szene wirft der Gewinner die anderen aus dem Zug.</p>
+      <p class="actions">
+        <a class="button" href="#film">Video ansehen, 1:05</a>
+        <a href="mailto:alperen.oncul@ieee.org">E-Mail</a>
+        <a href="https://github.com/nclalperen">GitHub</a>
+        <a href="https://www.linkedin.com/in/alperen-oncul">LinkedIn</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="tabletop">
+  <div class="band intro">
+    <h2>Tabletop</h2>
+    <div>
+      <p class="large">In Tabletop spielen Freunde klassische Tischspiele online an ungewöhnlichen Orten, zum Beispiel in einem fahrenden Zug oder nachts auf einem Schiff. Das erste Spiel darin ist Okey 101, ein türkisches Spiel mit Spielsteinen für vier Personen.</p>
+      <p>Batak, ein Kartenspiel, ist gerade in Arbeit. Tabletop ist ein Arbeitstitel.</p>
+      <p>Ich entscheide über die Regeln, das Aussehen und darüber, was ins Spiel kommt. Den größten Teil des Codes schreiben AI Agents nach Plänen, die ich freigebe. <a href="#agents">So funktioniert das</a></p>
+    </div>
+  </div>
+
+  <figure class="film" id="film">
+    <div>
+      <video src="../assets/video/tabletop-okey101.mp4" poster="../assets/img/tabletop-poster.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Tabletop: eine Partie Okey 101 an einem Tisch in einem fahrenden Zug, der Character Creator und ein Tisch nachts auf einem Schiff"></video>
+      <button type="button" aria-label="Video abspielen, eine Minute und fünf Sekunden" hidden><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></button>
+    </div>
+    <figcaption>Etwa eine Minute Okey 101 aus der aktuellen Version, ohne Ton. Die Online-Szene zeigt zwei Fenster auf einem PC.</figcaption>
+  </figure>
+
+  <div class="scenes">
+    <figure class="shot wide" data-loop="../assets/video/ship.mp4">
+      <img src="../assets/img/ship.webp" width="1600" height="834" loading="lazy" alt="Derselbe Tisch nachts auf dem Deck eines Schiffs, mit Vollmond, Leuchtturm und Möwen auf der Reling">
+      <figcaption>Ein anderer Ort: nachts auf einem Schiff</figcaption>
+    </figure>
+    <figure class="shot ghost" data-loop="../assets/video/ghost.mp4">
+      <img src="../assets/img/ghost.webp" width="1600" height="834" loading="lazy" alt="Drei Spieler am Tisch im Zugwagen. Hinter dem Fenster fährt ein blasser Geisterzug vorbei">
+      <figcaption>Ein Geisterzug fährt am Fenster vorbei</figcaption>
+    </figure>
+    <figure class="shot tomato" data-loop="../assets/video/tomato.mp4">
+      <img src="../assets/img/tomato.webp" width="1280" height="666" loading="lazy" alt="Eine Tomate, bereit zum Wurf auf den Spieler mit dem Partyhut, während der Schaffner vorbeigeht">
+      <figcaption>Man kann mit Tomaten werfen</figcaption>
+    </figure>
+    <figure class="shot deal" data-loop="../assets/video/deal.mp4">
+      <img src="../assets/img/deal.webp" width="960" height="500" loading="lazy" alt="Vier Paar Hände und viele Spielsteine, die über den grünen Filz fliegen">
+      <figcaption>Die Steine werden verteilt</figcaption>
+    </figure>
+    <figure class="shot creator" data-loop="../assets/video/creator.mp4">
+      <img src="../assets/img/creator.webp" width="960" height="500" loading="lazy" alt="Der Character Creator: eine Figur mit Dutt am Tisch, daneben ein Blatt mit Frisuren und Haarfarben">
+      <figcaption>Der Character Creator</figcaption>
+    </figure>
+  </div>
+
+  <div class="band facts">
+    <p>Der Host prüft jeden Spielzug. Wer die Verbindung verliert, kann wieder ins Spiel kommen.</p>
+    <p>Bots mit vier Schwierigkeitsstufen füllen leere Plätze.</p>
+    <dl>
+      <div><dt>Stand</dt><dd>In Entwicklung für Windows. Online mit Freunden gespielt. Noch kein Public Build.</dd></div>
+      <div><dt>Gemacht mit</dt><dd>Godot 4.7, GDScript, Steam networking</dd></div>
+      <div><dt>Seit</dt><dd>Februar 2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="games" aria-labelledby="games-h">
+  <div class="band lead-in">
+    <h2 id="games-h">Prototypen</h2>
+    <p>Drei kleinere Spiele. Keines davon ist veröffentlicht.</p>
+  </div>
+
+  <article class="proto geode">
+    <img src="../assets/img/geode-open.webp" width="1200" height="720" alt="Ein in zwei Hälften gespaltener Stein, mit braunen Bändern um einen Hohlraum voller Kristalle" loading="lazy">
+    <div>
+      <h3>Geode Lab</h3>
+      <p>Du reinigst einen rohen Stein, zeichnest eine Linie um ihn herum, arbeitest mit einem Meißel an der Linie entlang und spaltest ihn. Jeder Stein wird aus einem Seed erzeugt. Was drin ist, steht also schon vor dem ersten Schlag fest.</p>
+      <p>Die Stücke kommen auf einen Ladentisch, und das Preisschild schreibst du selbst.</p>
+      <p class="small">Godot, 3D. Begonnen im November 2026. Arbeitstitel.</p>
+    </div>
+  </article>
+
+  <article class="proto bof">
+    <img src="../assets/img/bof-studio.webp" width="1280" height="720" alt="Drei Personen an ihren Schreibtischen in einem kleinen Spielestudio in einem Waschsalon, an der Wand Poster ihrer fertigen Spiele" loading="lazy">
+    <div>
+      <h3>Bug or Feature?</h3>
+      <p>Du leitest ein kleines Spielestudio von 1985 bis 1995. Du kombinierst Ideen, schätzt, welchen Spielern das Ergebnis gefällt, und entscheidest, welche Bugs als Features im Spiel bleiben.</p>
+      <p class="small">JavaScript, 2D, läuft im Browser. Die Bilder sind mit Hilfe von AI im Code gezeichnet. Arbeitstitel.</p>
+    </div>
+  </article>
+
+  <article class="proto brick">
+    <img src="../assets/img/brick-wall.webp" width="1280" height="720" alt="Eine Ziegelmauer aus grünen Linien, daneben ein genehmigter Arbeitszettel" loading="lazy">
+    <div>
+      <h3>Project Brick</h3>
+      <p>Ein Spiel übers Mauern, aufgebaut auf Rigid-Body Physics. Der Mörtel ist erst nass, dann klebrig und am Ende hart. Die Fugen können reißen.</p>
+      <p class="small">Godot, 2D, Rapier Physics. Begonnen im Juli 2026. Arbeitstitel.</p>
+    </div>
+  </article>
+</section>
+
+<section id="software" aria-labelledby="software-h">
+  <div class="band">
+    <h2 id="software-h">Software</h2>
+
+    <article class="soft blade">
+      <figure>
+        <div class="stack">
+          <img class="back" src="../assets/img/bladecontrol-dashboard.webp" width="1400" height="648" alt="Das Dashboard von BladeControl mit Temperatur von Prozessor und Grafikkarte, Leistung und Schnellaktionen" loading="lazy">
+          <img class="front" src="../assets/img/bladecontrol-panel.webp" width="780" height="1055" alt="Das kleine Desktop-Panel von BladeControl: Lüfterziel, Performance Modes und Cooling Modes" loading="lazy">
+        </div>
+        <figcaption>Die Oberfläche mit Beispielwerten, aus einer Testversion nach 0.1.6.</figcaption>
+      </figure>
+      <div>
+        <h3>BladeControl</h3>
+        <p>Eine Windows-App, die Lüfter, Performance Modes und Temperatur eines Laptops steuert, des Razer Blade 16. Ein Background Service spricht mit der Hardware, und ein kleines Desktop-Panel schickt ihm Anfragen.</p>
+        <p>Es gibt etwa 1.000 automatische Tests. Geprüft habe ich die App auf einem Modell, dem Razer Blade 16 (RZ09-0483). Sie ist ein unabhängiges Projekt und wird von Razer weder hergestellt noch unterstützt.</p>
+        <p class="small">C#, .NET, WPF. Veröffentlicht, Version 0.1.6.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/BladeControl/releases" aria-label="Download: BladeControl">Download</a> <a href="https://github.com/nclalperen/BladeControl" aria-label="Code: BladeControl">Code</a></p>
+      </div>
+    </article>
+
+    <article class="soft wave">
+      <figure>
+        <div class="shot" data-loop="../assets/video/emwave-waveguide.mp4">
+          <img src="../assets/img/emwave-poster.webp" width="1200" height="614" alt="Eine Welle in Rot, Gelb und Blau läuft durch einen Block zwischen zwei Metallwänden" loading="lazy">
+        </div>
+        <figcaption>Ein Puls mit 10 GHz startet links und läuft durch einen dielektrischen Block zwischen zwei Metallwänden.</figcaption>
+      </figure>
+      <div>
+        <h3>emwave-c</h3>
+        <p>Ein Simulator, der elektromagnetische Wellen in Bewegung zeichnet. Du malst Materialien auf ein Grid, setzt Quellen und siehst, wie die Wellen reflektiert werden und interferieren.</p>
+        <p>Er löst die Maxwell-Gleichungen in 2D mit der Methode Finite-Difference Time-Domain, auf mehreren Threads. Auf meinem PC mit 32 Threads berechnet er etwa 2.000 Schritte pro Sekunde, bei einem Grid von 512 × 256. Jede Änderung wird unter Windows, macOS und Linux gebaut und getestet.</p>
+        <p>Der Anfang und der Core sind größtenteils meine eigene Arbeit. Spätere Teile haben AI Agents unter meiner Leitung geschrieben.</p>
+        <p class="small">C und C++. Seit Oktober 2025.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/emwave-c" aria-label="Code: emwave-c">Code</a></p>
+      </div>
+    </article>
+
+    <article class="soft deals">
+      <figure>
+        <picture>
+          <source media="(min-width: 46rem)" srcset="../assets/img/gametracker-deals.webp" width="1168" height="417">
+          <img src="../assets/img/gametracker-deals-small.webp" width="757" height="276" alt="Spiele im Angebot, jedes mit Preis, Rabatt, Preis pro Stunde und Bewertung" loading="lazy">
+        </picture>
+        <figcaption>Die Deals-Seite mit Beispieldaten.</figcaption>
+      </figure>
+      <div>
+        <h3>Game Tracker</h3>
+        <p>Eine Desktop-App für die eigene PC-Spielesammlung. Sie importiert deine Spiele aus Steam, verfolgt die Preise auf deiner Wishlist und hilft dir bei der Frage, was du als Nächstes spielst.</p>
+        <p class="small">TypeScript, React, Rust. Seit Oktober 2025. In Entwicklung, letztes Release 0.1.1.</p>
+        <p class="actions"><a class="button" href="https://github.com/nclalperen/game-tracker" aria-label="Code: Game Tracker">Code</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="agents" aria-labelledby="agents-h">
+  <div class="band">
+    <div class="intro">
+      <h2 id="agents-h">Wie ich mit AI Agents arbeite</h2>
+      <p class="large">Einen großen Teil des Codes in meinen Projekten schreiben AI Agents, vor allem Claude Code. Ich entscheide, was gebaut wird, und prüfe, was zurückkommt. So läuft es bei Tabletop:</p>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M100 118 300 52 500 104 700 40 900 96 1100 46" fill="none" stroke="#1d1411" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
+      <svg class="icon train" viewBox="0 0 80 40" aria-hidden="true"><path fill="#1d1411" d="M6 30 2 34h14v-4h46V8h4V4H46v4h2v8H28V6h2V3H18v3h2v10h-6c-5 0-8 3-8 8z"/><circle cx="20" cy="34" r="5" fill="#1d1411"/><circle cx="36" cy="34" r="5" fill="#1d1411"/><circle cx="54" cy="33" r="6" fill="#1d1411"/><path fill="#efe3cc" d="M52 11h7v7h-7z"/></svg>
+      <svg class="icon hills" viewBox="0 0 80 40" aria-hidden="true"><path fill="#1d1411" d="m2 38 18-24 9 11L46 4l32 34z"/><path fill="#efe3cc" d="m46 4 9 9-5 3-4-3-4 4-4-3z"/></svg>
+      <ol>
+        <li>Ich treffe die Entscheidung. Sie kommt in eine nummerierte Liste im Projekt, nach der jeder Agent arbeitet.</li>
+        <li>Ein Agent schreibt einen Plan für das Teil. Vor meiner Freigabe wird kein Code geschrieben.</li>
+        <li>Ein Agent baut ein Teil, in seiner eigenen Kopie des Projekts.</li>
+        <li>Ein zweiter Agent, der es nicht gebaut hat, prüft das Teil. Was „done“ bedeutet, ist vorher festgelegt.</li>
+        <li>Automatische Tests laufen, bevor das Teil in die Hauptversion kommt.</li>
+        <li>Ich spiele es. Alles, was man im Spiel sieht, hört oder benutzt, ist erst danach fertig.</li>
+      </ol>
+    </div>
+    <div class="notes">
+      <div><h3>Wie ich den Code lese</h3><p>Ich arbeite meistens mit Sprachen, die ich lesen und verstehen kann. Bei emwave-c habe ich Ende 2025 jede Zeile geprüft. Dafür sind meine Projekte jetzt zu groß, und die Modelle sind viel besser geworden. Deshalb lese ich Teile des Codes und nicht mehr alles.</p></div>
+      <div><h3>Zwei Fehler, die ich gefunden habe</h3><div><p>Bei BladeControl sagte mir ein Agent, dass ein Wechsel des Performance Mode auch die Lüfter wieder auf Automatik stellt. Darauf hatte er schon ein neues Bedienelement aufgebaut. Alle 778 Tests waren erfolgreich. Ich habe es abgelehnt, denn wer die Leistung ändert, soll nicht seine Lüftergeschwindigkeit verlieren. Danach fand der Agent dieselbe Annahme an sieben Stellen im Code. Jetzt sind die beiden Einstellungen getrennt, und Tests prüfen das. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">Zum Fix</a></p><p>Beim Spielen von Tabletop konnte ich in Okey 101 nach dem Öffnen meiner Hand keine neue Gruppe von Steinen ablegen, die Bots aber schon. Ich hatte die Drop Areas im Verdacht, und das war die Ursache: Die Gruppen auf dem Tisch bedeckten schon fast die ganze Fläche. Bots ziehen keine Steine, deshalb hatten sie das Problem nie. Es wurde am selben Tag behoben, und jetzt prüft ein Test diesen Fall.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+  <div class="band">
+    <h2 id="about-h">Kenntnisse und Studium</h2>
+    <dl class="skills">
+      <div><dt>Programmierung</dt><dd class="big">C#, C, GDScript, Python, MATLAB</dd></div>
+      <div><dt>Tools</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code</dd></div>
+      <div><dt>Sprachen</dt><dd>Türkisch (Muttersprache), Englisch (fortgeschritten), Deutsch (Mittelstufe)</dd></div>
+      <div><dt>Studium</dt><dd>B.Sc. in Elektrotechnik, Türkisch-Deutsche Universität, Istanbul, 2020 bis 2026. In meiner Bachelorarbeit habe ich gemessen, wie Rauschen, Entfernung und Wärme Netzwerkverbindungen über Stromleitungen beeinflussen.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="band">
+    <h2>Kontakt</h2>
+    <p class="mail"><a href="mailto:alperen.oncul@ieee.org">alperen.oncul@ieee.org</a> <a href="mailto:ncl.alperen@gmail.com">ncl.alperen@gmail.com</a></p>
+    <p class="actions">
+      <a href="https://github.com/nclalperen">github.com/nclalperen</a>
+      <a href="https://www.linkedin.com/in/alperen-oncul">linkedin.com/in/alperen-oncul</a>
+    </p>
+    <p class="small">Istanbul</p>
+  </div>
+</footer>
+
+<button type="button" id="motion" data-pause="Bewegte Bilder anhalten" data-play="Bewegte Bilder abspielen" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/><path class="go" d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+<script src="../loops.js"></script>
+</body>
+</html>

@@ -27,7 +27,7 @@
   loops.forEach(box => near.observe(box));
 
   function label() {
-    button.setAttribute('aria-label', on ? 'Pause the moving pictures' : 'Play the moving pictures');
+    button.setAttribute('aria-label', on ? button.dataset.pause : button.dataset.play);
     button.classList.toggle('off', !on);
   }
   button.hidden = false;
