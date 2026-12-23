@@ -59,7 +59,7 @@
     <div>
       <p class="large">In Tabletop, friends play classic tabletop games online in unusual places, such as a moving train or a ship at night. The first game in it is Okey 101, a Turkish tile game for four players.</p>
       <p>Batak, a card game, is being built now. Tabletop is a working title.</p>
-      <p>I decide which rules the game uses, how it looks and what goes into it. AI agents write most of the code, to plans I approve. <a href="#agents">How that works</a></p>
+      <p>I decide which rules the game uses, how it looks and what goes into it. I build it with AI agents. I approve their plans and read their code and pull requests one by one. <a href="#agents">How I work</a></p>
     </div>
   </div>
 
@@ -172,7 +172,7 @@
         <h3>emwave-c</h3>
         <p>A simulator that draws electromagnetic waves while they move. You paint materials onto a grid, place sources and watch the waves reflect and interfere.</p>
         <p>It solves Maxwell's equations in 2D with the finite-difference time-domain method, on several processor threads. On my 32-thread PC it computes about 2,000 steps per second on a 512 × 256 grid. Every change is built and tested on Windows, macOS and Linux.</p>
-        <p>The start and the core are mostly my own work. AI agents wrote later parts under my direction.</p>
+        <p>The start and the core are mostly my own work. I built later parts with AI agents and read the code they wrote.</p>
         <p class="small">C and C++. Since October 2025.</p>
         <p class="actions"><a class="button" href="https://github.com/nclalperen/emwave-c" aria-label="emwave-c code">Code</a></p>
       </div>
@@ -193,14 +193,31 @@
         <p class="actions"><a class="button" href="https://github.com/nclalperen/game-tracker" aria-label="Game Tracker code">Code</a></p>
       </div>
     </article>
+
+    <div class="forks">
+      <h3>Forks</h3>
+      <p>Two projects by other people that bring games to the Nintendo Switch. I forked them in December 2026 and added to them. They contain no game files, you need your own copy of the game.</p>
+      <div>
+        <article>
+          <h4>FasterThanLight NX</h4>
+          <p>Brings Project Wormhole, an open-source engine for FTL: Faster Than Light, to the Switch. I added controls that need only the controller, without a cursor. I also shortened the pauses when the game cleans up its memory. In the same battle on a PC, they went from 89 ms to 18 ms.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/FasterThanLight-nx/commits/controller-first" aria-label="My changes to FasterThanLight NX">My changes</a> <a href="https://github.com/Thaolia/FasterThanLight-nx" aria-label="FasterThanLight NX, original project">Original project</a></p>
+        </article>
+        <article>
+          <h4>Warband NX</h4>
+          <p>Runs Mount &amp; Blade: Warband directly on the Switch. I made the menus, the inventory and the orders work with the d-pad or the stick, and added analogue camera and zoom controls to the world map. I also fixed a black screen on the Switch Lite. The controls are tested on a Switch Lite.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/warband-nx/commits/main" aria-label="My changes to Warband NX">My changes</a> <a href="https://github.com/SazukinPavel/warband-nx" aria-label="Warband NX, original project">Original project</a></p>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="agents" aria-labelledby="agents-h">
   <div class="band">
     <div class="intro">
-      <h2 id="agents-h">How I work with AI agents</h2>
-      <p class="large">AI agents, mainly Claude Code, write a large part of the code in my projects. I decide what gets built and check what comes back. This is the routine on Tabletop:</p>
+      <h2 id="agents-h">How I work</h2>
+      <p class="large">I split my projects into small pieces and keep the decisions, tasks and bugs in writing. I write code together with AI agents, mainly Claude Code. I approve the plans and read the code myself. This is the routine on Tabletop:</p>
     </div>
     <div class="map">
       <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M100 118 300 52 500 104 700 40 900 96 1100 46" fill="none" stroke="#1d1411" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
@@ -210,13 +227,17 @@
         <li>I make the decision. It goes into a numbered list in the project that every agent works from.</li>
         <li>An agent writes a plan for each piece of work. No code is written before I approve it.</li>
         <li>One agent builds one piece, in its own copy of the project.</li>
-        <li>A second agent, which didn't build it, checks the piece against what "done" was agreed to mean.</li>
-        <li>Automated tests run before the piece goes into the main version.</li>
+        <li>A second agent, which didn't build it, checks the piece against what "done" was agreed to mean. Automated tests run as well.</li>
+        <li>I read the code and the pull requests one by one.</li>
         <li>I play it. Anything the player sees, hears or handles is done only after that.</li>
       </ol>
     </div>
     <div class="notes">
-      <div><h3>How I read the code</h3><p>I mostly work in programming languages I can read and follow. On emwave-c, in late 2025, I checked every line. My projects are too big for that now and the models have become much better, so I read parts of the code instead of all of it.</p></div>
+      <div><h3>CC0 assets</h3><p>For ready-made 3D models and textures I use CC0 assets, for example from Poly Haven and Kenney. Every asset is on a list with its source and licence, and a test checks that list.</p></div>
+      <div><h3>How I keep track</h3><div><p>Every piece of work has its own note. It says what the piece is, what must not be changed and when it is done. A board in Obsidian shows which pieces are planned, which are being built and which are already in the game.</p><p>I also use Obsidian regularly for bug reports, ideas for rooms and characters, design notes and progress reports. BladeControl and Geode Lab have their own folders there.</p></div></div>
+    </div>
+    <div class="notes">
+      <div><h3>How I read the code</h3><p>I read the code and the pull requests from the AI agents one by one. This is also why I work in programming languages I understand.</p></div>
       <div><h3>Two mistakes I caught</h3><div><p>In BladeControl, an agent told me that changing the performance mode also sets the fans back to automatic, and it had built a new control on top of that. All 778 tests passed. I rejected it, because changing a power setting shouldn't reset the fan speed you chose. The agent then found the same assumption in seven places in the code. Now the two settings are separate, and tests check it. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">See the fix</a></p><p>While playing Okey 101, I couldn't put a new group of tiles on the table after laying down my first ones, but the bots could. I suspected the areas where you drop the tiles, and that was the cause: the groups already on the table covered nearly the whole space. Bots don't drag tiles, so they never ran into it. It was fixed the same day, and a test now covers it.</p></div></div>
     </div>
   </div>
@@ -227,7 +248,7 @@
     <h2 id="about-h">Skills and education</h2>
     <dl class="skills">
       <div><dt>Programming</dt><dd class="big">C#, C, GDScript, Python, MATLAB</dd></div>
-      <div><dt>Tools</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code</dd></div>
+      <div><dt>Tools</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code, Obsidian</dd></div>
       <div><dt>Languages</dt><dd>Turkish (native), English (advanced), German (intermediate)</dd></div>
       <div><dt>Education</dt><dd>B.Sc. in Electrical and Electronics Engineering, Turkish-German University, Istanbul, 2020 to 2026. My bachelor thesis measured how noise, distance and heat affect network connections over power lines.</dd></div>
     </dl>

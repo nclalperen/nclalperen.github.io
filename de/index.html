@@ -59,7 +59,7 @@
     <div>
       <p class="large">In Tabletop treffen sich Freunde online und spielen klassische Gesellschaftsspiele an ungewöhnlichen Orten, zum Beispiel in einem fahrenden Zug oder nachts auf einem Schiff. Das erste Spiel ist Okey 101, ein türkisches Spiel mit Zahlensteinen für vier Personen.</p>
       <p>Das zweite Spiel, das türkische Kartenspiel Batak, ist gerade in Arbeit. Tabletop ist ein Arbeitstitel.</p>
-      <p>Ich entscheide, welche Regeln gelten, wie das Spiel aussieht und was hineinkommt. Den größten Teil des Codes schreiben KI-Agenten nach Plänen, die ich vorher freigebe. <a href="#agents">Mehr dazu</a></p>
+      <p>Ich entscheide, welche Regeln gelten, wie das Spiel aussieht und was hineinkommt. Ich entwickle es zusammen mit KI-Agenten. Ihre Pläne gebe ich frei, ihren Code und ihre Pull Requests lese ich einzeln durch. <a href="#agents">So arbeite ich</a></p>
     </div>
   </div>
 
@@ -126,7 +126,7 @@
     <div>
       <h3>Bug or Feature?</h3>
       <p>Du leitest von 1985 bis 1995 ein kleines Spielestudio. Du kombinierst Ideen, überlegst, welchen Spielern das Ergebnis gefallen wird, und entscheidest, welche Bugs als Features im Spiel bleiben.</p>
-      <p class="small">JavaScript, 2D, läuft im Browser. Die Grafik wird per Code gezeichnet. Der Code ist mit KI-Hilfe entstanden. Arbeitstitel.</p>
+      <p class="small">JavaScript, 2D, läuft im Browser. Die Grafik wird per Code gezeichnet, dabei hat KI geholfen. Arbeitstitel.</p>
     </div>
   </article>
 
@@ -172,7 +172,7 @@
         <h3>emwave-c</h3>
         <p>Ein Simulator, der elektromagnetische Wellen in Bewegung zeigt. Du zeichnest Materialien auf ein Gitter, setzt Wellenquellen und siehst, wie die Wellen reflektiert werden und sich überlagern.</p>
         <p>Er löst die Maxwell-Gleichungen in 2D mit der FDTD-Methode (finite Differenzen im Zeitbereich) und nutzt mehrere Threads des Prozessors. Auf meinem PC mit 32 Threads berechnet er bei einem Gitter mit 512 × 256 Zellen etwa 2.000 Zeitschritte pro Sekunde. Jede Änderung wird unter Windows, macOS und Linux kompiliert und getestet.</p>
-        <p>Die ersten Teile und der Kern sind größtenteils meine eigene Arbeit. Spätere Teile haben KI-Agenten nach meinen Vorgaben geschrieben.</p>
+        <p>Die ersten Teile und der Kern sind größtenteils meine eigene Arbeit. Spätere Teile habe ich zusammen mit KI-Agenten entwickelt und ihren Code gelesen.</p>
         <p class="small">C und C++. Seit Oktober 2025.</p>
         <p class="actions"><a class="button" href="https://github.com/nclalperen/emwave-c" aria-label="Quellcode: emwave-c">Quellcode</a></p>
       </div>
@@ -193,14 +193,31 @@
         <p class="actions"><a class="button" href="https://github.com/nclalperen/game-tracker" aria-label="Quellcode: Game Tracker">Quellcode</a></p>
       </div>
     </article>
+
+    <div class="forks">
+      <h3>Forks</h3>
+      <p>Zwei Projekte von anderen, die Spiele auf die Nintendo Switch bringen. Ich habe sie im Dezember 2026 geforkt und erweitert. Spieldateien sind nicht dabei, man muss das Spiel selbst besitzen.</p>
+      <div>
+        <article>
+          <h4>FasterThanLight NX</h4>
+          <p>Bringt Project Wormhole auf die Switch, eine Open-Source-Engine für FTL: Faster Than Light. Ich habe eine Steuerung gebaut, die nur den Controller braucht und keinen Mauszeiger. Außerdem habe ich die Pausen verkürzt, in denen das Spiel seinen Speicher aufräumt. Im selben Kampf auf dem PC sanken sie von 89 ms auf 18 ms.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/FasterThanLight-nx/commits/controller-first" aria-label="Meine Änderungen: FasterThanLight NX">Meine Änderungen</a> <a href="https://github.com/Thaolia/FasterThanLight-nx" aria-label="Originalprojekt: FasterThanLight NX">Originalprojekt</a></p>
+        </article>
+        <article>
+          <h4>Warband NX</h4>
+          <p>Lässt Mount &amp; Blade: Warband direkt auf der Switch laufen. Menüs, Inventar und Befehle kann man jetzt mit dem Steuerkreuz oder dem Stick bedienen. Auf der Weltkarte lassen sich Kamera und Zoom stufenlos mit dem Stick steuern. Auf der Switch Lite blieb der Bildschirm schwarz, auch das habe ich behoben. Die Steuerung ist auf einer Switch Lite getestet.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/warband-nx/commits/main" aria-label="Meine Änderungen: Warband NX">Meine Änderungen</a> <a href="https://github.com/SazukinPavel/warband-nx" aria-label="Originalprojekt: Warband NX">Originalprojekt</a></p>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="agents" aria-labelledby="agents-h">
   <div class="band">
     <div class="intro">
-      <h2 id="agents-h">Wie ich mit KI-&#8288;Agenten arbeite</h2>
-      <p class="large">Einen großen Teil des Codes in meinen Projekten schreiben KI-Agenten, vor allem Claude Code. Ich entscheide, was gebaut wird, und prüfe das Ergebnis. Bei Tabletop läuft das so:</p>
+      <h2 id="agents-h">Wie ich arbeite</h2>
+      <p class="large">Ich teile meine Projekte in kleine Aufgaben auf und halte Entscheidungen, Aufgaben und Fehler schriftlich fest. Den Code schreibe ich zusammen mit KI-Agenten, vor allem mit Claude Code. Ich gebe die Pläne frei und lese den Code selbst. Bei Tabletop läuft das so:</p>
     </div>
     <div class="map">
       <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M100 118 300 52 500 104 700 40 900 96 1100 46" fill="none" stroke="#1d1411" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
@@ -210,13 +227,17 @@
         <li>Ich entscheide, was gemacht wird. Die Entscheidung kommt auf eine nummerierte Liste im Projekt, an die sich alle Agenten halten.</li>
         <li>Ein Agent schreibt einen Plan für die Aufgabe. Bevor ich den Plan freigebe, wird kein Code geschrieben.</li>
         <li>Den Code für eine Aufgabe schreibt nur ein Agent. Er arbeitet in seiner eigenen Kopie des Projekts.</li>
-        <li>Ein zweiter Agent, der nicht daran gearbeitet hat, prüft das Ergebnis. Die Kriterien dafür sind vorher festgelegt.</li>
-        <li>Automatisierte Tests laufen, bevor die Änderung in den Hauptzweig kommt.</li>
+        <li>Ein zweiter Agent, der nicht daran gearbeitet hat, prüft das Ergebnis nach festgelegten Kriterien. Auch automatisierte Tests laufen.</li>
+        <li>Ich lese den Code und die Pull Requests einzeln durch.</li>
         <li>Zum Schluss spiele ich selbst. Alles, was man im Spiel sieht, hört oder benutzt, gilt erst danach als fertig.</li>
       </ol>
     </div>
     <div class="notes">
-      <div><h3>Wie ich den Code lese</h3><p>Ich arbeite meistens mit Programmiersprachen, die ich lesen und verstehen kann. Bei emwave-c habe ich Ende 2025 jede Zeile geprüft. Dafür sind meine Projekte inzwischen zu groß, und die KI-Modelle sind viel besser geworden. Deshalb lese ich jetzt nur noch Teile des Codes.</p></div>
+      <div><h3>CC0-Assets</h3><p>Bei fertigen 3D-Modellen und Texturen nutze ich CC0-Assets, zum Beispiel von Poly Haven und Kenney. Jedes Asset steht mit Quelle und Lizenz auf einer Liste, und ein Test prüft diese Liste.</p></div>
+      <div><h3>Wie ich den Überblick behalte</h3><div><p>Jede Aufgabe hat ihre eigene Notiz. Dort steht, worum es geht, was nicht verändert werden darf und wann die Aufgabe fertig ist. Ein Board in Obsidian zeigt, welche Aufgaben geplant sind, welche in Arbeit sind und welche schon im Spiel sind.</p><p>Obsidian nutze ich auch regelmäßig für Fehlerberichte, Ideen für Räume und Figuren, Notizen zum Design und Fortschrittsberichte. BladeControl und Geode Lab haben dort eigene Ordner.</p></div></div>
+    </div>
+    <div class="notes">
+      <div><h3>Wie ich den Code lese</h3><p>Ich lese den Code und die Pull Requests der KI-Agenten einzeln durch. Auch deshalb arbeite ich mit Programmiersprachen, die ich verstehe.</p></div>
       <div><h3>Zwei Fehler, die mir aufgefallen sind</h3><div><p>Bei BladeControl sagte mir ein Agent, dass beim Wechsel des Leistungsmodus auch die Lüfter auf Automatik zurückgestellt werden. Auf dieser Annahme hatte er schon ein neues Bedienelement aufgebaut. Alle 778 Tests waren erfolgreich. Ich habe die Änderung trotzdem abgelehnt, denn die gewählte Lüfterdrehzahl soll bleiben, wenn man den Leistungsmodus ändert. Danach fand der Agent dieselbe Annahme an sieben Stellen im Code. Jetzt sind Leistungsmodus und Lüfter getrennt, und Tests prüfen das. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">Zur Korrektur</a></p><p>Beim Spielen von Okey 101 konnte ich nach dem ersten Auslegen keine neue Kombination mehr auf den Tisch legen, die Bots aber schon. Ich hatte die Flächen im Verdacht, auf denen man die Steine auslegt, und dort lag der Fehler: Die Kombinationen auf dem Tisch bedeckten schon fast die ganze Fläche. Bots legen ihre Steine ohne Drag-and-drop, deshalb hatten sie das Problem nie. Der Fehler wurde am selben Tag behoben, und jetzt prüft ein Test diesen Fall.</p></div></div>
     </div>
   </div>
@@ -227,7 +248,7 @@
     <h2 id="about-h">Kenntnisse und Studium</h2>
     <dl class="skills">
       <div><dt>Programmiersprachen</dt><dd class="big">C#, C, GDScript, Python, MATLAB</dd></div>
-      <div><dt>Tools</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code</dd></div>
+      <div><dt>Tools</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code, Obsidian</dd></div>
       <div><dt>Sprachen</dt><dd>Türkisch (Muttersprache), Englisch (fortgeschritten), Deutsch (Mittelstufe)</dd></div>
       <div><dt>Studium</dt><dd>B.Sc. in Elektrotechnik, Türkisch-Deutsche Universität, Istanbul, 2020 bis 2026. In meiner Bachelorarbeit habe ich gemessen, wie Störungen, Entfernung und Wärme die Datenübertragung über Stromleitungen (Powerline) beeinflussen.</dd></div>
     </dl>

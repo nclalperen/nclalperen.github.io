@@ -23,7 +23,7 @@ body { margin: 0; background: var(--wood); color: var(--cream); font: 1.0625rem/
 
 .band { max-width: calc(77.5rem + 2 * var(--pad)); margin-inline: auto; padding-inline: var(--pad); padding-block: clamp(3.25rem, 7vw, 5.75rem); }
 
-h1, h2, h3, .mail { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; line-height: .95; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+h1, h2, h3, h4, .mail { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; line-height: .95; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
 h1 { font-size: clamp(3.9rem, 13.5vw, 11rem); line-height: .97; }
 h2 { font-size: clamp(2.9rem, 8vw, 6rem); }
 h3 { font-size: clamp(2.5rem, 5.5vw, 4.25rem); }
@@ -112,6 +112,11 @@ dd { margin: .15rem 0 0; }
 .stack { display: grid; }
 .stack .back { display: none; }
 .stack .front { width: min(100%, 21rem); margin-inline: auto; }
+
+.forks { margin-top: clamp(3.5rem, 7vw, 6rem); }
+.forks > div { display: grid; gap: 2.5rem 4rem; margin-top: 2.25rem; }
+.forks article { border-top: 1px solid #7c8cb8; padding-top: 1.4rem; }
+.forks h4 { font-size: clamp(2rem, 3vw, 2.75rem); }
 
 /* How I work: a railway line, like the map on the carriage wall */
 #agents { background: var(--felt); --soft: #c9dccb; }
@@ -208,6 +213,7 @@ footer { background: #a8200e; }
   .map li::before { left: 50%; top: calc(var(--y) - 170px); transform: translate(-50%, -50%); width: 1.6rem; height: 1.6rem; box-shadow: 0 0 0 6px #efe3cc; }
   .map li:nth-child(1) { --y: 118px; } .map li:nth-child(2) { --y: 52px; } .map li:nth-child(3) { --y: 104px; }
   .map li:nth-child(4) { --y: 40px; } .map li:nth-child(5) { --y: 96px; } .map li:nth-child(6) { --y: 46px; }
+  .forks > div { grid-template-columns: 1fr 1fr; }
   .notes { grid-template-columns: 1fr 2.15fr; }
   .notes > div > div { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
   .skills { grid-template-columns: 1fr 1fr; column-gap: 4rem; }

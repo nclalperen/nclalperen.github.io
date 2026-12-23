@@ -59,7 +59,7 @@
     <div>
       <p class="large">Tabletop'ta arkadaşlarınla çevrimiçi buluşup klasik masa oyunları oynuyorsun. Masa bazen hareket hâlindeki bir trende, bazen de gece vakti bir gemide kuruluyor. İlk oyun, dört kişiyle oynanan Okey 101.</p>
       <p>İkinci oyun olan Batak şu anda yapım aşamasında. Tabletop, projenin geçici adı.</p>
-      <p>Hangi kuralların geçerli olacağına, oyunun nasıl görüneceğine ve oyunda nelerin yer alacağına ben karar veriyorum. Kodun çoğunu, benim onayladığım planlara göre yapay zekâ ajanları yazıyor. <a href="#agents">Nasıl çalıştığımı oku</a></p>
+      <p>Hangi kuralların geçerli olacağına, oyunun nasıl görüneceğine ve oyunda nelerin yer alacağına ben karar veriyorum. Oyunu yapay zekâ ajanlarıyla birlikte geliştiriyorum. Planlarını ben onaylıyor, kodlarını ve PR'larını tek tek okuyorum. <a href="#agents">Nasıl çalıştığımı oku</a></p>
     </div>
   </div>
 
@@ -172,7 +172,7 @@
         <h3>emwave-c</h3>
         <p>Elektromanyetik dalgaları hareket hâlinde gösteren bir simülatör. Bir ızgaranın üzerine malzemeler çizip dalga kaynakları yerleştiriyorsun. Sonra dalgaların nasıl yansıdığını ve girişim yaptığını izliyorsun.</p>
         <p>Maxwell denklemlerini iki boyutta, zaman domeninde sonlu farklar (FDTD) yöntemiyle çözüyor ve işlemcinin birden çok iş parçacığını kullanıyor. 32 iş parçacıklı işlemcimde, 512 × 256 hücrelik bir ızgarada saniyede yaklaşık 2.000 adım hesaplıyor. Her değişiklik Windows, macOS ve Linux'ta derlenip test ediliyor.</p>
-        <p>Projenin ilk hâli ve çekirdeği büyük ölçüde bana ait. Sonraki bölümleri benim yönlendirmemle yapay zekâ ajanları yazdı.</p>
+        <p>Projenin ilk hâli ve çekirdeği büyük ölçüde bana ait. Sonraki bölümleri yapay zekâ ajanlarıyla birlikte geliştirdim ve yazdıkları kodu okudum.</p>
         <p class="small">C ve C++. Ekim 2025'ten beri.</p>
         <p class="actions"><a class="button" href="https://github.com/nclalperen/emwave-c" aria-label="Kaynak kodu: emwave-c">Kaynak kodu</a></p>
       </div>
@@ -193,14 +193,31 @@
         <p class="actions"><a class="button" href="https://github.com/nclalperen/game-tracker" aria-label="Kaynak kodu: Game Tracker">Kaynak kodu</a></p>
       </div>
     </article>
+
+    <div class="forks">
+      <h3>Forklar</h3>
+      <p>Başkalarının başlattığı, oyunları Nintendo Switch'e taşıyan iki proje. Aralık 2026'da bunları forklayıp üzerlerine eklemeler yaptım. İçlerinde oyun dosyası yok, oyunun sende zaten olması gerekiyor.</p>
+      <div>
+        <article>
+          <h4>FasterThanLight NX</h4>
+          <p>FTL: Faster Than Light için yazılmış açık kaynaklı Project Wormhole motorunu Switch'e taşıyor. Oyunun imleç olmadan, yalnızca oyun koluyla oynanmasını sağladım. Oyun belleği temizlerken yaşanan duraklamaları da kısalttım. Bilgisayarda, aynı savaşta 89 ms'den 18 ms'ye indiler.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/FasterThanLight-nx/commits/controller-first" aria-label="Değişikliklerim: FasterThanLight NX">Değişikliklerim</a> <a href="https://github.com/Thaolia/FasterThanLight-nx" aria-label="Asıl proje: FasterThanLight NX">Asıl proje</a></p>
+        </article>
+        <article>
+          <h4>Warband NX</h4>
+          <p>Mount &amp; Blade: Warband'i doğrudan Switch'te çalıştırıyor. Menüleri, envanteri ve emirleri yön tuşlarıyla ya da çubukla kullanılır hâle getirdim. Dünya haritasında kamera ve yakınlaştırma artık çubukla kademeli olarak ayarlanıyor. Switch Lite'taki siyah ekran hatasını da düzelttim. Kontroller bir Switch Lite'ta denendi.</p>
+          <p class="actions"><a href="https://github.com/nclalperen/warband-nx/commits/main" aria-label="Değişikliklerim: Warband NX">Değişikliklerim</a> <a href="https://github.com/SazukinPavel/warband-nx" aria-label="Asıl proje: Warband NX">Asıl proje</a></p>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="agents" aria-labelledby="agents-h">
   <div class="band">
     <div class="intro">
-      <h2 id="agents-h">Yapay zekâ ajanlarıyla nasıl çalışıyorum</h2>
-      <p class="large">Projelerimdeki kodun büyük bir kısmını yapay zekâ ajanları yazıyor. En çok Claude Code kullanıyorum. Neyin yapılacağına ben karar veriyorum, ortaya çıkan işi de ben kontrol ediyorum. Tabletop'ta düzen şöyle:</p>
+      <h2 id="agents-h">Nasıl çalışıyorum</h2>
+      <p class="large">Projelerimi küçük parçalara bölüyorum. Kararları, işleri ve hataları yazılı olarak takip ediyorum. Kodu yapay zekâ ajanlarıyla birlikte yazıyorum, en çok Claude Code kullanıyorum. Planları ben onaylıyor, kodu kendim okuyorum. Tabletop'ta düzen şöyle:</p>
     </div>
     <div class="map">
       <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M100 118 300 52 500 104 700 40 900 96 1100 46" fill="none" stroke="#1d1411" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
@@ -210,13 +227,17 @@
         <li>Kararları ben veriyorum. Her karar, projedeki numaralı karar listesine yazılıyor ve bütün ajanlar bu listeye uyuyor.</li>
         <li>Bir ajan, yapılacak iş için plan yazıyor. Ben planı onaylamadan kod yazılmıyor.</li>
         <li>Her iş ayrı bir ajana veriliyor. Ajan, projenin kendisine ayrılmış bir kopyasında çalışıyor.</li>
-        <li>Sonucu, o işte çalışmamış ikinci bir ajan kontrol ediyor. Bir işin hangi koşullarda bitmiş sayılacağı baştan belirleniyor.</li>
-        <li>İş ana sürüme eklenmeden önce otomatik testler çalışıyor.</li>
+        <li>Sonucu, o işte çalışmamış ikinci bir ajan baştan belirlenen koşullara göre kontrol ediyor. Otomatik testler de çalışıyor.</li>
+        <li>Kodu ve PR'ları tek tek okuyorum.</li>
         <li>Son olarak oyunu ben oynuyorum. Oyuncunun gördüğü, duyduğu ya da kullandığı her şey ancak bundan sonra bitmiş sayılıyor.</li>
       </ol>
     </div>
     <div class="notes">
-      <div><h3>Kodu nasıl okuyorum</h3><p>Çoğunlukla okuyup takip edebildiğim programlama dilleriyle çalışıyorum. 2025'in sonunda emwave-c'nin her satırını kontrol ettim. Projelerim artık bunun için fazla büyük, yapay zekâ modelleri de o günden bu yana çok gelişti. Bu yüzden artık kodun tamamını değil, bir kısmını okuyorum.</p></div>
+      <div><h3>CC0 assetler</h3><p>Hazır 3D model ve kaplamalarda CC0 assetler kullanıyorum, örneğin Poly Haven ve Kenney'den. Her asset, kaynağı ve lisansıyla birlikte bir listeye yazılıyor. Bu listeyi bir test denetliyor.</p></div>
+      <div><h3>İşleri nasıl takip ediyorum</h3><div><p>Her işin kendi notu var. Notta işin ne olduğu, nelere dokunulmayacağı ve işin ne zaman bitmiş sayılacağı yazıyor. Obsidian'daki panoda hangi işlerin planlandığı, hangilerinin üzerinde çalışıldığı ve hangilerinin oyuna girdiği görünüyor.</p><p>Hata kayıtlarını, oda ve karakter fikirlerini, tasarım notlarını ve ilerleme raporlarını da Obsidian'da düzenli olarak tutuyorum. BladeControl ve Geode Lab'in de orada kendi klasörleri var.</p></div></div>
+    </div>
+    <div class="notes">
+      <div><h3>Kodu nasıl okuyorum</h3><p>Yapay zekâ ajanlarının yazdığı kodu ve PR'ları tek tek okuyorum. Anladığım programlama dilleriyle çalışmamın sebebi de bu.</p></div>
       <div><h3>Yakaladığım iki hata</h3><div><p>BladeControl'de bir ajan bana, performans modu değişince fanların da otomatiğe döndüğünü söyledi. Arayüze buna dayanan yeni bir ayar da eklemişti. 778 testin hepsi başarılıydı. Ben kabul etmedim, çünkü performans modu değişse bile kullanıcının seçtiği fan hızı aynı kalmalı. Ajan daha sonra aynı varsayımı kodda yedi yerde buldu. Artık iki ayar birbirinden bağımsız ve bunu testler denetliyor. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">Düzeltmeyi gör</a></p><p>Okey 101 oynarken el açtıktan sonra masaya yeni per koyamıyordum, ama botlar koyabiliyordu. Perlerin konduğu alandan şüphelendim. Sorun gerçekten oradaydı: Masadaki perler bu alanın neredeyse tamamını kaplıyordu. Botlar taş sürüklemediği için bu sorunla hiç karşılaşmamıştı. Hata aynı gün düzeltildi ve artık bir test bunu denetliyor.</p></div></div>
     </div>
   </div>
@@ -227,7 +248,7 @@
     <h2 id="about-h">Beceriler ve eğitim</h2>
     <dl class="skills">
       <div><dt>Programlama dilleri</dt><dd class="big">C#, C, GDScript, Python, MATLAB</dd></div>
-      <div><dt>Araçlar</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code</dd></div>
+      <div><dt>Araçlar</dt><dd class="big">Godot, Git, GitHub Actions, Claude Code, Obsidian</dd></div>
       <div><dt>Yabancı diller</dt><dd>İngilizce (ileri düzey), Almanca (orta düzey)</dd></div>
       <div><dt>Eğitim</dt><dd>Türk-Alman Üniversitesi, Elektrik-Elektronik Mühendisliği (lisans), İstanbul, 2020-2026. Bitirme tezimde elektrik hatları üzerinden haberleşmeyi (powerline) inceledim. Gürültünün, mesafenin ve sıcaklığın bağlantıyı nasıl etkilediğini ölçtüm.</dd></div>
     </dl>
