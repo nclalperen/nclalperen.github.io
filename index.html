@@ -59,7 +59,7 @@
     <div>
       <p class="large">In Tabletop, friends play classic tabletop games online in unusual places, such as a moving train or a ship at night. The first game in it is Okey 101, a Turkish tile game for four players.</p>
       <p>Batak, a card game, is being built now. Tabletop is a working title.</p>
-      <p>I decide the rules, the look and what goes into the game. AI agents write most of the code, to plans I approve. <a href="#agents">How that works</a></p>
+      <p>I decide which rules the game uses, how it looks and what goes into it. AI agents write most of the code, to plans I approve. <a href="#agents">How that works</a></p>
     </div>
   </div>
 
@@ -85,7 +85,7 @@
       <figcaption>You can throw tomatoes at the other players</figcaption>
     </figure>
     <figure class="shot deal" data-loop="assets/video/deal.mp4">
-      <img src="assets/img/deal.webp" width="960" height="500" loading="lazy" alt="Four pairs of hands and a cloud of tiles flying over the green felt">
+      <img src="assets/img/deal.webp" width="960" height="500" loading="lazy" alt="The players' hands around the table and tiles flying over the green felt">
       <figcaption>The tiles are dealt</figcaption>
     </figure>
     <figure class="shot creator" data-loop="assets/video/creator.mp4">
@@ -95,7 +95,7 @@
   </div>
 
   <div class="band facts">
-    <p>The host checks every move. A player who loses the connection can rejoin the game.</p>
+    <p>The host's PC checks every move. A player who loses the connection can come back to the table.</p>
     <p>Bots with four difficulty levels fill empty seats.</p>
     <dl>
       <div><dt>State</dt><dd>In development for Windows. Played online with friends. No public build yet.</dd></div>
@@ -208,7 +208,7 @@
       <svg class="icon hills" viewBox="0 0 80 40" aria-hidden="true"><path fill="#1d1411" d="m2 38 18-24 9 11L46 4l32 34z"/><path fill="#efe3cc" d="m46 4 9 9-5 3-4-3-4 4-4-3z"/></svg>
       <ol>
         <li>I make the decision. It goes into a numbered list in the project that every agent works from.</li>
-        <li>An agent writes a plan for the piece. No code is written before I approve it.</li>
+        <li>An agent writes a plan for each piece of work. No code is written before I approve it.</li>
         <li>One agent builds one piece, in its own copy of the project.</li>
         <li>A second agent, which didn't build it, checks the piece against what "done" was agreed to mean.</li>
         <li>Automated tests run before the piece goes into the main version.</li>
@@ -216,8 +216,8 @@
       </ol>
     </div>
     <div class="notes">
-      <div><h3>How I read the code</h3><p>I mostly work in languages I can read and follow. On emwave-c, in late 2025, I checked every line. My projects are too big for that now and the models have become much better, so I read parts of the code instead of all of it.</p></div>
-      <div><h3>Two mistakes I caught</h3><div><p>In BladeControl, an agent told me that changing the performance mode also sets the fans back to automatic, and it had built a new control on top of that. All 778 tests passed. I rejected it, because changing a power setting shouldn't take away your fan speed. The agent then found the same assumption in seven places in the code. Now the two settings are separate, and tests check it. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">See the fix</a></p><p>While playing Tabletop, I couldn't lay a new group of tiles after opening my hand in Okey 101, but the bots could. I suspected the drop areas, and that was the cause: the groups already on the table covered nearly the whole space. Bots don't drag tiles, so they never ran into it. It was fixed the same day, and a test now covers it.</p></div></div>
+      <div><h3>How I read the code</h3><p>I mostly work in programming languages I can read and follow. On emwave-c, in late 2025, I checked every line. My projects are too big for that now and the models have become much better, so I read parts of the code instead of all of it.</p></div>
+      <div><h3>Two mistakes I caught</h3><div><p>In BladeControl, an agent told me that changing the performance mode also sets the fans back to automatic, and it had built a new control on top of that. All 778 tests passed. I rejected it, because changing a power setting shouldn't reset the fan speed you chose. The agent then found the same assumption in seven places in the code. Now the two settings are separate, and tests check it. <a href="https://github.com/nclalperen/BladeControl/commit/59a55f30960cc2334e3e9fcf4343966f8616dbf4">See the fix</a></p><p>While playing Okey 101, I couldn't put a new group of tiles on the table after laying down my first ones, but the bots could. I suspected the areas where you drop the tiles, and that was the cause: the groups already on the table covered nearly the whole space. Bots don't drag tiles, so they never ran into it. It was fixed the same day, and a test now covers it.</p></div></div>
     </div>
   </div>
 </section>
